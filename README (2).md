@@ -165,12 +165,3 @@ The complete presentation is available in:
 **Urban_Company_Product_Teardown.pdf**
 
 ---
-
-## Author
-
-**Kundan Bansal**
-
-Mechanical Engineering  
-Netaji Subhas University of Technology (NSUT)
-
-Interested in Product Management, Growth Strategy, Analytics, and AI-driven Product Development.
