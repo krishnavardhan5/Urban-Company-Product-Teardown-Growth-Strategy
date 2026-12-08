@@ -111,4 +111,3 @@ The complete presentation is available in:
 
 Urban_Company_Product_Teardown.pdf
 
-Author
